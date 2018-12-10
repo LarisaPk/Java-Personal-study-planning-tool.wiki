@@ -1,6 +1,4 @@
-# Description
-The project has been made for the Object-Oriented Programming with Java course from Laurea University of Applied sciences.
-## Usage
+# Usage
 The purpose of this tool is to create a study plan and save it into a database. With the tool you can add courses into the personal study plan, mark them completed and print out courses to be studied in a given semester. The tool includes the following functionality:
 
 * Adding a course - press "Add a course" button, insert the information and press "OK"
